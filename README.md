@@ -1,6 +1,7 @@
 ### 👨🏻‍💻 &nbsp;About Me
 
-💡 &nbsp; I have a degree in Systems Analysis and Development from Universidade Anhembi Morumbi (2021).
+💡 &nbsp; I'm Postgraduate in Java Applied Engineering  from UNIPDS (2026)
+  - I have a degree in Systems Analysis and Development from Universidade Anhembi Morumbi (2021).
   - I have 6 semesters of the Information Systems course at UFMS.
   - I have technical training in Computer Assistant by ETESP (2014)
 
